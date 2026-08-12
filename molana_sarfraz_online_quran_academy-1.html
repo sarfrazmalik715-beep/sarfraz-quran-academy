@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مولانا سرفراز آنلائن قرآن اکیڈمی</title>
+<meta name="description" content="مولانا سرفراز آنلائن قرآن اکیڈمی — ناظرہ، حفظ، تجوید، ترجمہ و بنیادی اسلامی تعلیمات آنلائن۔">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;600;700&family=Amiri:wght@400;700&family=Poppins:wght@400;500;600;700&display=swap');
+:root{--green:#063d2d;--green2:#0b5a42;--gold:#b38a3d;--cream:#faf7ee;--text:#18362c;--white:#fff}
+*{box-sizing:border-box;scroll-behavior:smooth}
+body{margin:0;color:var(--text);background:var(--cream);font-family:"Noto Naskh Arabic",serif}
+body.en{font-family:Poppins,Arial,sans-serif;direction:ltr}
+.container{width:min(1120px,92%);margin:auto}
+.top{background:#fff;padding:20px 0}
+.header{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{display:flex;align-items:center;gap:14px}
+.logo-mark{width:64px;height:64px;border:3px solid var(--green);border-radius:50%;display:grid;place-items:center;font-size:35px;color:var(--green)}
+.logo h1{margin:0;color:var(--green);font-size:25px}
+.logo p{margin:2px 0 0;font-family:Poppins,Arial;font-size:14px}
+.actions{display:flex;align-items:center;gap:12px}
+.lang button{padding:9px 14px;border:1px solid var(--green);background:white;cursor:pointer}
+.lang .active{background:var(--green);color:white}
+.whatsapp{font-family:Poppins,Arial;font-weight:600;color:var(--green)}
+.nav{background:var(--green);color:white}
+.nav ul{list-style:none;margin:0;padding:0;display:flex;justify-content:center;gap:38px}
+.nav a{display:block;color:white;text-decoration:none;padding:14px 5px;font-size:17px}
+.hero{min-height:540px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:40px;padding:65px 0;background:radial-gradient(circle at 20% 30%,#fff 0,#f8f2df 45%,#efe6ce 100%)}
+.hero h2{font-size:48px;line-height:1.25;margin:0;color:var(--green)}
+.hero h2 span{color:var(--gold)}
+.hero p{font-size:21px;line-height:1.9}
+.buttons{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:13px 24px;border-radius:9px;text-decoration:none;font-weight:700;border:2px solid var(--green)}
+.btn.primary{background:var(--green);color:white}.btn.light{color:var(--green);background:white}
+.quran-box{min-height:390px;border-radius:28px;display:grid;place-items:center;position:relative;background:linear-gradient(135deg,#0a4a36,#082e23);box-shadow:0 20px 50px #123b2a40}
+.quran{font-family:Amiri,serif;color:#ead9a5;text-align:center;font-size:86px;line-height:1.2}
+.quran small{display:block;color:white;font-family:Poppins;font-size:16px;margin-top:15px}
+.badge{position:absolute;top:22px;right:22px;background:#fff;color:var(--green);padding:12px 17px;border-radius:50px;font-weight:700}
+.features{background:white;margin-top:-25px;position:relative;border:1px solid #d9c99e;border-radius:18px;display:grid;grid-template-columns:repeat(4,1fr);padding:22px}
+.feature{text-align:center;padding:8px 15px;border-left:1px solid #ddd}.feature:last-child{border:0}
+.feature b{display:block;font-size:18px}.feature span{font-size:14px;color:#557067}
+section{padding:70px 0}
+.section-title{text-align:center;font-size:36px;color:var(--green);margin:0 0 38px}
+.section-title:after{content:" ✦ ";display:block;color:var(--gold);font-size:18px;margin-top:3px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:#fff;border:1px solid #dfcfaa;border-radius:17px;padding:28px;text-align:center;transition:.25s}
+.card:hover{transform:translateY(-5px);box-shadow:0 12px 25px #00000010}
+.icon{width:68px;height:68px;margin:auto;border-radius:50%;display:grid;place-items:center;background:var(--green);color:#e7d29a;font-size:31px}
+.card h3{font-size:23px;margin:16px 0 8px}.card p{line-height:1.8;color:#52645e}
+.why{background:white}
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.why-item{padding:25px;border-radius:15px;background:var(--cream);text-align:center}.why-item strong{font-size:20px;display:block;margin:8px}
+.cta{background:var(--green);color:white;padding:55px 0}.cta-inner{display:flex;align-items:center;justify-content:space-between;gap:30px}.cta h2{font-size:34px;margin:0}.cta p{font-size:18px}
+footer{background:#062d22;color:white;padding:45px 0 15px}.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:40px}.footer h3{color:#e6d49f;font-size:22px}.footer a{color:white;text-decoration:none;display:block;margin:8px 0}.copyright{text-align:center;border-top:1px solid #ffffff25;margin-top:30px;padding-top:15px;color:#cbd8d3;font-family:Poppins;font-size:13px}
+.mobile{display:none}
+@media(max-width:800px){
+ .header{flex-wrap:wrap}.actions{width:100%;justify-content:space-between}
+ .nav ul{gap:13px;overflow:auto;justify-content:flex-start;padding:0 4%}.nav a{font-size:14px;white-space:nowrap}
+ .hero{grid-template-columns:1fr;text-align:center;padding:45px 0}.hero h2{font-size:38px}.hero p{font-size:18px}.buttons{justify-content:center}
+ .features{grid-template-columns:1fr 1fr}.feature{border-bottom:1px solid #ddd}.feature:nth-child(2){border-left:0}
+ .cards,.why-grid{grid-template-columns:1fr}.footer-grid{grid-template-columns:1fr}.cta-inner{flex-direction:column;text-align:center}
+}
+</style>
+</head>
+<body>
+<div class="top">
+  <div class="container header">
+    <div class="logo">
+      <div class="logo-mark">☪</div>
+      <div><h1 data-ur="مولانا سرفراز آنلائن قرآن اکیڈمی" data-en="Molana Sarfraz Online Quran Academy">مولانا سرفراز آنلائن قرآن اکیڈمی</h1>
+      <p>Molana Sarfraz Online Quran Academy</p></div>
+    </div>
+    <div class="actions">
+      <div class="lang"><button id="urBtn" class="active" onclick="setLang('ur')">اردو</button><button id="enBtn" onclick="setLang('en')">English</button></div>
+      <div class="whatsapp">🟢 0342-5813495</div>
+    </div>
+  </div>
+</div>
+
+<nav class="nav"><div class="container"><ul>
+<li><a href="#home" data-ur="ہوم" data-en="Home">ہوم</a></li>
+<li><a href="#courses" data-ur="ہمارے کورسز" data-en="Courses">ہمارے کورسز</a></li>
+<li><a href="#why" data-ur="ہم کیوں؟" data-en="Why Us?">ہم کیوں؟</a></li>
+<li><a href="#about" data-ur="ہمارے بارے میں" data-en="About Us">ہمارے بارے میں</a></li>
+<li><a href="#contact" data-ur="رابطہ کریں" data-en="Contact">رابطہ کریں</a></li>
+</ul></div></nav>
+
+<main id="home">
+<section class="hero">
+ <div class="container" style="display:contents">
+  <div>
+   <h2><span data-ur="مولانا سرفراز" data-en="Molana Sarfraz">مولانا سرفراز</span><br>
+   <span data-ur="آنلائن قرآن اکیڈمی" data-en="Online Quran Academy">آنلائن قرآن اکیڈمی</span></h2>
+   <p data-ur="گھر بیٹھے ماہر اساتذہ سے قرآنِ مجید کی تعلیم، تجوید کے ساتھ، آسان اور مؤثر انداز میں حاصل کریں۔"
+      data-en="Learn the Holy Quran from experienced teachers from the comfort of your home, with Tajweed and an effective learning approach.">گھر بیٹھے ماہر اساتذہ سے قرآنِ مجید کی تعلیم، تجوید کے ساتھ، آسان اور مؤثر انداز میں حاصل کریں۔</p>
+   <div class="buttons">
+    <a class="btn primary" href="https://wa.me/923425813495" target="_blank" data-ur="واٹس ایپ پر رابطہ کریں" data-en="Contact on WhatsApp">واٹس ایپ پر رابطہ کریں</a>
+    <a class="btn light" href="#contact" data-ur="فری ٹرائل کلاس" data-en="Free Trial Class">فری ٹرائل کلاس</a>
+   </div>
+  </div>
+  <div class="quran-box"><div class="badge" data-ur="آن لائن قرآن کلاسز" data-en="Online Quran Classes">آن لائن قرآن کلاسز</div>
+   <div class="quran">اقْرَأْ<br><small>Read • Learn • Understand</small></div>
+  </div>
+ </div>
+</section>
+
+<div class="container features">
+ <div class="feature">👨‍🏫 <b data-ur="ماہر اساتذہ" data-en="Expert Teachers">ماہر اساتذہ</b><span data-ur="تجربہ کار اور تربیت یافتہ" data-en="Experienced & trained">تجربہ کار اور تربیت یافتہ</span></div>
+ <div class="feature">💻 <b data-ur="آن لائن کلاسز" data-en="Online Classes">آن لائن کلاسز</b><span data-ur="Zoom / Google Meet پر" data-en="Via Zoom / Google Meet">Zoom / Google Meet پر</span></div>
+ <div class="feature">⏰ <b data-ur="لچک دار اوقات" data-en="Flexible Timings">لچک دار اوقات</b><span data-ur="آپ کے وقت کے مطابق" data-en="According to your schedule">آپ کے وقت کے مطابق</span></div>
+ <div class="feature">📜 <b data-ur="سرٹیفکیٹ" data-en="Certificate">سرٹیفکیٹ</b><span data-ur="کورس مکمل کرنے پر" data-en="On course completion">کورس مکمل کرنے پر</span></div>
+</div>
+
+<section id="courses">
+ <div class="container"><h2 class="section-title" data-ur="ہمارے کورسز" data-en="Our Courses">ہمارے کورسز</h2>
+ <div class="cards">
+  <div class="card"><div class="icon">ا</div><h3 data-ur="ناظرہ قرآن" data-en="Quran Reading">ناظرہ قرآن</h3><p data-ur="بچوں اور بڑوں کے لیے قرآنِ پاک صحیح تلفظ کے ساتھ پڑھنا سیکھیں۔" data-en="Learn to read the Holy Quran with correct pronunciation for children and adults.">بچوں اور بڑوں کے لیے قرآنِ پاک صحیح تلفظ کے ساتھ پڑھنا سیکھیں۔</p></div>
+  <div class="card"><div class="icon">ح</div><h3 data-ur="حفظِ قرآن" data-en="Quran Memorization">حفظِ قرآن</h3><p data-ur="قرآنِ پاک حفظ کرنے کے لیے منظم اور بہترین پروگرام۔" data-en="A structured and effective program for memorizing the Holy Quran.">قرآنِ پاک حفظ کرنے کے لیے منظم اور بہترین پروگرام۔</p></div>
+  <div class="card"><div class="icon">ق</div><h3 data-ur="تجوید و قراءت" data-en="Tajweed & Qira'at">تجوید و قراءت</h3><p data-ur="قواعدِ تجوید اور خوبصورت قراءت کے ساتھ قرآن پڑھنے کی تربیت۔" data-en="Learn Quran recitation with Tajweed rules and beautiful Qira'at.">قواعدِ تجوید اور خوبصورت قراءت کے ساتھ قرآن پڑھنے کی تربیت۔</p></div>
+  <div class="card"><div class="icon">🕌</div><h3 data-ur="بنیادی اسلامی تعلیمات" data-en="Basic Islamic Studies">بنیادی اسلامی تعلیمات</h3><p data-ur="نماز، دعائیں، اخلاقیات اور دیگر ضروری اسلامی تعلیمات۔" data-en="Prayer, duas, manners and other essential Islamic teachings.">نماز، دعائیں، اخلاقیات اور دیگر ضروری اسلامی تعلیمات۔</p></div>
+  <div class="card"><div class="icon">👧</div><h3 data-ur="بچوں کے لیے کورسز" data-en="Kids Courses">بچوں کے لیے کورسز</h3><p data-ur="بچوں کے لیے خصوصی اور آسان طریقۂ تعلیم۔" data-en="Specially designed, easy-to-follow lessons for children.">بچوں کے لیے خصوصی اور آسان طریقۂ تعلیم۔</p></div>
+  <div class="card"><div class="icon">📖</div><h3 data-ur="ترجمہ و تفسیر" data-en="Translation & Tafseer">ترجمہ و تفسیر</h3><p data-ur="قرآنِ مجید کے ترجمہ و تفسیر کو آسان انداز میں سمجھیں۔" data-en="Understand the translation and Tafseer of the Holy Quran in an easy way.">قرآنِ مجید کے ترجمہ و تفسیر کو آسان انداز میں سمجھیں۔</p></div>
+ </div></div>
+</section>
+
+<section id="why" class="why"><div class="container">
+<h2 class="section-title" data-ur="ہمیں کیوں منتخب کریں؟" data-en="Why Choose Us?">ہمیں کیوں منتخب کریں؟</h2>
+<div class="why-grid">
+ <div class="why-item">🏠<strong data-ur="گھر بیٹھے تعلیم" data-en="Learn From Home">گھر بیٹھے تعلیم</strong><span data-ur="اپنے گھر سے قرآن کی تعلیم حاصل کریں۔" data-en="Learn Quran comfortably from your home.">اپنے گھر سے قرآن کی تعلیم حاصل کریں۔</span></div>
+ <div class="why-item">👨‍🏫<strong data-ur="فرداً فرداً توجہ" data-en="Personal Attention">فرداً فرداً توجہ</strong><span data-ur="ہر طالب علم کو اس کی ضرورت کے مطابق توجہ۔" data-en="Personal attention according to each student's needs.">ہر طالب علم کو اس کی ضرورت کے مطابق توجہ۔</span></div>
+ <div class="why-item">⭐<strong data-ur="معیاری تعلیم" data-en="Quality Education">معیاری تعلیم</strong><span data-ur="قرآنِ مجید کی تعلیم معیاری اور مؤثر انداز میں۔" data-en="Quality and effective Quran education.">قرآنِ مجید کی تعلیم معیاری اور مؤثر انداز میں۔</span></div>
+</div></div></section>
+
+<section id="about"><div class="container" style="text-align:center;max-width:850px">
+<h2 class="section-title" data-ur="ہمارے بارے میں" data-en="About Us">ہمارے بارے میں</h2>
+<p style="font-size:20px;line-height:2" data-ur="مولانا سرفراز آنلائن قرآن اکیڈمی کا مقصد دنیا بھر میں بچوں اور بڑوں کو قرآنِ مجید اور بنیادی اسلامی تعلیمات معیاری، آسان اور قابلِ اعتماد انداز میں فراہم کرنا ہے۔"
+data-en="Molana Sarfraz Online Quran Academy aims to provide children and adults worldwide with quality, accessible and reliable Quranic and basic Islamic education.">مولانا سرفراز آنلائن قرآن اکیڈمی کا مقصد دنیا بھر میں بچوں اور بڑوں کو قرآنِ مجید اور بنیادی اسلامی تعلیمات معیاری، آسان اور قابلِ اعتماد انداز میں فراہم کرنا ہے۔</p>
+</div></section>
+
+<section class="cta" id="contact"><div class="container cta-inner">
+<div><h2 data-ur="آج ہی فری ٹرائل کلاس بک کریں!" data-en="Book Your Free Trial Class Today!">آج ہی فری ٹرائل کلاس بک کریں!</h2>
+<p data-ur="اپنے بچوں یا خود کے لیے بہتر مستقبل کا انتخاب کریں۔" data-en="Choose a better Quranic learning journey for yourself or your children.">اپنے بچوں یا خود کے لیے بہتر مستقبل کا انتخاب کریں۔</p></div>
+<a class="btn light" href="https://wa.me/923425813495?text=السلام%20علیکم،%20میں%20فری%20ٹرائل%20کلاس%20کے%20بارے%20میں%20معلومات%20چاہتا%20ہوں۔" target="_blank">WhatsApp: 0342-5813495</a>
+</div></section>
+</main>
+
+<footer>
+<div class="container footer-grid">
+ <div><h3 data-ur="مولانا سرفراز آنلائن قرآن اکیڈمی" data-en="Molana Sarfraz Online Quran Academy">مولانا سرفراز آنلائن قرآن اکیڈمی</h3>
+ <p data-ur="ہمارا مقصد قرآن کی تعلیم کو ہر گھر تک آسان اور معیاری انداز میں پہنچانا ہے۔" data-en="Our mission is to make quality Quran education accessible to every home.">ہمارا مقصد قرآن کی تعلیم کو ہر گھر تک آسان اور معیاری انداز میں پہنچانا ہے۔</p></div>
+ <div><h3 data-ur="فوری لنکس" data-en="Quick Links">فوری لنکس</h3><a href="#courses" data-ur="ہمارے کورسز" data-en="Courses">ہمارے کورسز</a><a href="#about" data-ur="ہمارے بارے میں" data-en="About Us">ہمارے بارے میں</a><a href="#contact" data-ur="رابطہ کریں" data-en="Contact">رابطہ کریں</a></div>
+ <div><h3 data-ur="رابطہ" data-en="Contact">رابطہ</h3><p>📱 0342-5813495</p><p data-ur="🌍 دنیا بھر میں آن لائن کلاسز" data-en="🌍 Online classes worldwide">🌍 دنیا بھر میں آن لائن کلاسز</p></div>
+</div>
+<div class="container copyright">© 2026 Molana Sarfraz Online Quran Academy. All Rights Reserved.</div>
+</footer>
+
+<script>
+function setLang(lang){
+ document.body.classList.toggle('en',lang==='en');
+ document.documentElement.lang=lang;
+ document.documentElement.dir=lang==='ur'?'rtl':'ltr';
+ document.querySelectorAll('[data-ur]').forEach(el=>el.textContent=el.getAttribute('data-'+lang));
+ document.getElementById('urBtn').classList.toggle('active',lang==='ur');
+ document.getElementById('enBtn').classList.toggle('active',lang==='en');
+}
+</script>
+</body>
+</html>
